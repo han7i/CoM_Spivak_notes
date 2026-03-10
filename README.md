@@ -1,0 +1,1 @@
+Michael Spivak 所著 Calculus on Manifolds: A Modern Approach to Classical Theorems of Advanced Calculus 部分习题解答与笔记，仅供个人记录，内容恐多有舛谬。
